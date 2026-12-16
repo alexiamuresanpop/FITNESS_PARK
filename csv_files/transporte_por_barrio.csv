@@ -1,0 +1,132 @@
+﻿COD_BAR,NOMBRE,metro_stations_count,bus_stops_count,total_transport_stops_count
+011,Palacio,4,46,50
+012,Embajadores,7,31,38
+013,Cortes,1,30,31
+014,Justicia,3,18,21
+015,Universidad,6,45,51
+016,Sol,7,14,21
+021,Imperial,1,35,36
+022,Acacias,2,34,36
+023,Chopera,1,21,22
+024,Legazpi,1,21,22
+025,Delicias,2,22,24
+026,Palos de la Frontera,1,22,23
+027,Atocha,2,23,25
+031,Pacífico,2,30,32
+032,Adelfas,1,18,19
+033,Estrella,0,24,24
+034,Ibiza,1,21,22
+035,Los Jerónimos,1,30,31
+036,Niño Jesús,3,14,17
+041,Recoletos,2,23,25
+042,Goya,6,45,51
+043,Fuente del Berro,1,18,19
+044,Guindalera,3,48,51
+045,Lista,5,24,29
+046,Castellana,1,27,28
+051,El Viso,2,55,57
+052,Prosperidad,6,39,45
+053,Ciudad Jardín,3,18,21
+054,Hispanoamérica,3,53,56
+055,Nueva España,2,49,51
+056,Castilla,5,57,62
+061,Bellas Vistas,1,21,22
+062,Cuatro Caminos,6,39,45
+063,Castillejos,2,25,27
+064,Almenara,2,35,37
+065,Valdeacederas,0,31,31
+066,Berruguete,1,12,13
+071,Gaztambide,1,14,15
+072,Arapiles,1,15,16
+073,Trafalgar,8,25,33
+074,Almagro,5,31,36
+075,Ríos Rosas,2,30,32
+076,Vallehermoso,4,32,36
+081,El Pardo,0,23,23
+082,Fuentelarreina,0,14,14
+083,Peñagrande,2,78,80
+084,Pilar,1,45,46
+085,La Paz,3,72,75
+086,Valverde,4,144,148
+087,Mirasierra,4,81,85
+088,El Goloso,1,14,15
+091,Casa de Campo,8,52,60
+092,Argüelles,2,30,32
+093,Ciudad Universitaria,3,114,117
+094,Valdezarza,2,33,35
+095,Valdemarín,0,36,36
+096,El Plantío,0,33,33
+097,Aravaca,0,58,58
+101,Los Cármenes,1,30,31
+102,Puerta del Ángel,2,48,50
+103,Lucero,1,59,60
+104,Aluche,3,84,87
+105,Campamento,1,36,37
+106,Cuatro Vientos,1,14,15
+107,Águilas,1,77,78
+111,Comillas,1,15,16
+112,Opañel,5,22,27
+113,San Isidro,0,42,42
+114,Vista Alegre,3,37,40
+115,Puerta Bonita,0,41,41
+116,Buenavista,3,88,91
+117,Abrantes,4,46,50
+121,Orcasitas,0,41,41
+122,Orcasur,1,38,39
+123,San Fermín,1,25,26
+124,Almendrales,1,27,28
+125,Moscardó,1,17,18
+126,Zofío,0,24,24
+127,Pradolongo,0,14,14
+131,Entrevías,0,77,77
+132,San Diego,2,28,30
+133,Palomeras Bajas,2,58,60
+134,Palomeras Sureste,2,71,73
+135,Portazgo,1,39,40
+136,Numancia,0,45,45
+141,Pavones,1,33,34
+142,Horcajo,0,12,12
+143,Marroquina,0,25,25
+144,Media Legua,2,27,29
+145,Fontarrón,0,37,37
+146,Vinateros,1,25,26
+151,Ventas,1,66,67
+152,Pueblo Nuevo,3,61,64
+153,Quintana,4,21,25
+154,La Concepción,1,28,29
+155,San Pascual,1,25,26
+156,San Juan Bautista,2,23,25
+157,Colina,0,14,14
+158,Atalaya,0,5,5
+159,Costillares,2,29,31
+161,Palomas,0,20,20
+162,Piovera,0,24,24
+163,Canillas,2,55,57
+164,Pinar del Rey,6,77,83
+165,Apóstol Santiago,1,22,23
+166,Valdefuentes,0,137,137
+171,Villaverde Alto - Casco Histórico de Villaverde,2,77,79
+172,San Cristóbal,0,9,9
+173,Butarque,0,24,24
+174,Los Rosales,1,45,46
+175,Ángeles,1,41,42
+181,Casco Histórico de Vallecas,4,63,67
+182,Santa Eugenia,0,39,39
+183,Ensanche de Vallecas,1,59,60
+191,Casco Histórico de Vicálvaro,5,65,70
+192,Valdebernardo,0,37,37
+193,Valderrivas,0,20,20
+194,El Cañaveral,0,22,22
+201,Simancas,2,57,59
+202,Hellín,0,13,13
+203,Amposta,1,11,12
+204,Arcos,2,36,38
+205,Rosas,3,47,50
+206,Rejas,0,42,42
+207,Canillejas,1,36,37
+208,El Salvador,1,34,35
+211,Alameda de Osuna,2,40,42
+212,Aeropuerto,2,25,27
+213,Casco Histórico de Barajas,0,9,9
+214,Timón,1,38,39
+215,Corralejos,1,36,37
