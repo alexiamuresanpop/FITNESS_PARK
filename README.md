@@ -38,3 +38,22 @@ Contains the municipal polygons.
 ### `EDA/`
 
 Contains the exploratory data analysis. This is where the prepared data are inspected and visualised to understand the neighbourhoods, gym distribution and relationships between variables.
+
+### `data_science/`
+
+Contains the models that produce the shortlist of candidate neighbourhoods.
+
+- `ds_model.ipynb`: classifier of past location decisions, hyperparameter tuning (section 2.6), clustering, and the profit estimate for each candidate.
+- `madrid_neighbourhoods_with_gym_transport_counts.csv`, `boundaries_cleaned/`, `gymdata_cleaned/`: the input data.
+- `model_outputs/`: tables and figures produced by the notebook.
+
+To run it, from the `data_science/` folder (Python 3.14):
+
+```
+pip install -r requirements.txt
+jupyter nbconvert --to notebook --execute --inplace ds_model.ipynb
+```
+
+It takes several minutes. Set `RUN_TUNING = False` in section 2.6 to skip the tuning check.
+
+All euro figures depend on assumptions (rent, fees, costs, members per club) that Fitness Park has not confirmed.

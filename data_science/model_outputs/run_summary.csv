@@ -1,0 +1,23 @@
+,value
+label,c_all5
+n_c1,57
+model,logit_compact
+features,log_pop1544+log_income+log_density+log_metro+dist_centre_km
+cv_auc,0.793
+cv_precision_top20,0.726
+eta,1.19
+eta_ci_low,0.569
+eta_ci_high,1.81
+eta_boot_low,0.612
+eta_boot_high,1.802
+k_clusters,5
+spearman_opinions,0.584
+spearman_alt_label,0.897
+competition,all5
+kpi_draws,2000
+kpi_top1,San Cristóbal
+baseline,Aluche
+kpi_baseline_median,236018
+spearman_kpi_classifier,-0.022
+n_reliable,6
+seed,42
