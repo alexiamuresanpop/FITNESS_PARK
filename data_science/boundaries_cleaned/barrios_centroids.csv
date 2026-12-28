@@ -1,0 +1,132 @@
+barrio_id,barrio_name,district_id,district_name,area_ha,centroid_inside_polygon,x_utm,y_utm
+011,Palacio,01,Centro,146.99,True,439417.8,4474110.9
+012,Embajadores,01,Centro,103.37,True,440397.2,4473417.2
+013,Cortes,01,Centro,59.19,True,440880.2,4474035.6
+014,Justicia,01,Centro,73.94,True,440900.8,4475014.2
+015,Universidad,01,Centro,94.8,True,440020.8,4475244.2
+016,Sol,01,Centro,44.53,True,440226.8,4474314.6
+021,Imperial,02,Arganzuela,96.77,True,439045.6,4473089.6
+022,Acacias,02,Arganzuela,107.34,True,439982.9,4472513.4
+023,Chopera,02,Arganzuela,56.78,True,440672.3,4471808.8
+024,Legazpi,02,Arganzuela,141.45,True,441682.9,4471151.4
+025,Delicias,02,Arganzuela,105.47,True,441453.5,4472027.9
+026,Palos de la Frontera,02,Arganzuela,64.84,True,441057.6,4472774.3
+027,Atocha,02,Arganzuela,73.57,True,442131.2,4472353.0
+031,Pacífico,03,Retiro,75.83,True,442407.5,4472859.1
+032,Adelfas,03,Retiro,64.08,True,443062.2,4472494.7
+033,Estrella,03,Retiro,102.55,True,443534.9,4473931.0
+034,Ibiza,03,Retiro,49.2,True,442791.8,4474469.3
+035,Los Jerónimos,03,Retiro,190.64,True,441870.7,4473905.7
+036,Niño Jesús,03,Retiro,64.33,True,442862.9,4473660.9
+041,Recoletos,04,Salamanca,87.31,True,441820.9,4475110.4
+042,Goya,04,Salamanca,77.03,True,442789.9,4475153.8
+043,Fuente del Berro,04,Salamanca,85.26,True,443691.3,4475116.5
+044,Guindalera,04,Salamanca,160.28,True,443463.6,4476402.1
+045,Lista,04,Salamanca,52.02,True,442676.7,4475927.6
+046,Castellana,04,Salamanca,77.34,True,441959.6,4476104.3
+051,El Viso,05,Chamartín,170.92,True,441927.3,4477361.0
+052,Prosperidad,05,Chamartín,104.01,True,443241.5,4477279.7
+053,Ciudad Jardín,05,Chamartín,76.23,True,442929.8,4477733.2
+054,Hispanoamérica,05,Chamartín,171.25,True,442584.7,4478520.7
+055,Nueva España,05,Chamartín,179.01,True,442506.7,4479342.2
+056,Castilla,05,Chamartín,216.13,True,442382.3,4480625.7
+061,Bellas Vistas,06,Tetuán,71.52,True,439996.5,4478217.7
+062,Cuatro Caminos,06,Tetuán,118.5,True,440894.0,4478108.1
+063,Castillejos,06,Tetuán,70.47,True,441146.7,4479092.7
+064,Almenara,06,Tetuán,99.94,True,441142.6,4480229.4
+065,Valdeacederas,06,Tetuán,116.34,True,440304.6,4479832.0
+066,Berruguete,06,Tetuán,60.71,True,440230.4,4479011.4
+071,Gaztambide,07,Chamberí,50.65,True,439389.9,4476283.3
+072,Arapiles,07,Chamberí,57.82,True,439947.6,4476214.6
+073,Trafalgar,07,Chamberí,61.19,True,440530.9,4476037.3
+074,Almagro,07,Chamberí,93.79,True,441175.0,4476032.1
+075,Ríos Rosas,07,Chamberí,97.54,True,440826.7,4477096.7
+076,Vallehermoso,07,Chamberí,106.92,True,439682.4,4477158.9
+081,El Pardo,08,Fuencarral - El Pardo,18758.32,True,435018.7,4489409.6
+082,Fuentelarreina,08,Fuencarral - El Pardo,138.26,True,437127.6,4481421.8
+083,Peñagrande,08,Fuencarral - El Pardo,288.73,True,438480.3,4481152.7
+084,Pilar,08,Fuencarral - El Pardo,136.32,True,439853.0,4480959.0
+085,La Paz,08,Fuencarral - El Pardo,215.48,True,440957.9,4481394.7
+086,Valverde,08,Fuencarral - El Pardo,898.12,True,442483.6,4483501.2
+087,Mirasierra,08,Fuencarral - El Pardo,699.28,True,439024.3,4483094.2
+088,El Goloso,08,Fuencarral - El Pardo,2649.31,True,440716.0,4487307.2
+091,Casa de Campo,09,Moncloa - Aravaca,1746.05,True,436118.5,4475050.3
+092,Argüelles,09,Moncloa - Aravaca,75.75,True,439109.1,4475533.3
+093,Ciudad Universitaria,09,Moncloa - Aravaca,1425.09,True,437391.5,4478627.0
+094,Valdezarza,09,Moncloa - Aravaca,139.75,True,439188.7,4479644.9
+095,Valdemarín,09,Moncloa - Aravaca,330.25,True,433968.0,4480009.1
+096,El Plantío,09,Moncloa - Aravaca,352.82,True,430409.7,4480219.6
+097,Aravaca,09,Moncloa - Aravaca,583.35,True,433939.5,4478516.4
+101,Los Cármenes,10,Latina,129.2,True,437550.4,4472579.7
+102,Puerta del Ángel,10,Latina,137.53,True,437908.0,4473487.3
+103,Lucero,10,Latina,167.9,True,436327.9,4472679.6
+104,Aluche,10,Latina,284.98,True,435779.5,4471531.8
+105,Campamento,10,Latina,919.59,True,431785.3,4470817.7
+106,Cuatro Vientos,10,Latina,542.99,True,433434.7,4468973.5
+107,Águilas,10,Latina,360.96,True,434547.9,4470420.1
+111,Comillas,11,Carabanchel,66.61,True,439577.0,4471676.7
+112,Opañel,11,Carabanchel,110.73,True,438741.1,4471320.1
+113,San Isidro,11,Carabanchel,189.93,True,438190.5,4472031.6
+114,Vista Alegre,11,Carabanchel,158.92,True,436700.7,4470681.2
+115,Puerta Bonita,11,Carabanchel,160.86,True,437262.3,4470159.5
+116,Buenavista,11,Carabanchel,561.32,True,436656.9,4468769.6
+117,Abrantes,11,Carabanchel,156.46,True,438358.4,4470074.3
+121,Orcasitas,12,Usera,135.64,True,439516.3,4468916.3
+122,Orcasur,12,Usera,138.74,True,440733.1,4469305.3
+123,San Fermín,12,Usera,147.54,True,441500.0,4469120.9
+124,Almendrales,12,Usera,78.01,True,440646.0,4470576.4
+125,Moscardó,12,Usera,90.88,True,440009.8,4471173.4
+126,Zofío,12,Usera,77.4,True,439279.9,4470110.4
+127,Pradolongo,12,Usera,109.57,True,439974.5,4469968.7
+131,Entrevías,13,Puente de Vallecas,597.19,True,442858.6,4469574.3
+132,San Diego,13,Puente de Vallecas,106.99,True,443316.5,4471262.2
+133,Palomeras Bajas,13,Puente de Vallecas,172.39,True,444074.9,4470671.3
+134,Palomeras Sureste,13,Puente de Vallecas,310.86,True,445907.5,4470708.7
+135,Portazgo,13,Puente de Vallecas,124.53,True,444982.7,4471314.5
+136,Numancia,13,Puente de Vallecas,184.91,True,444116.8,4472307.0
+141,Pavones,14,Moratalaz,100.97,True,446353.4,4472183.4
+142,Horcajo,14,Moratalaz,74.59,True,446804.4,4473295.3
+143,Marroquina,14,Moratalaz,179.01,True,445646.5,4473543.4
+144,Media Legua,14,Moratalaz,99.9,True,444272.2,4473682.2
+145,Fontarrón,14,Moratalaz,96.46,True,445116.0,4472512.7
+146,Vinateros,14,Moratalaz,59.39,True,445482.8,4472936.1
+151,Ventas,15,Ciudad Lineal,319.8,True,445079.5,4474850.8
+152,Pueblo Nuevo,15,Ciudad Lineal,231.92,True,446095.7,4475266.9
+153,Quintana,15,Ciudad Lineal,72.31,True,445289.8,4476463.0
+154,La Concepción,15,Ciudad Lineal,88.59,True,444934.2,4476721.3
+155,San Pascual,15,Ciudad Lineal,105.27,True,444582.4,4477117.6
+156,San Juan Bautista,15,Ciudad Lineal,101.08,True,444343.2,4477988.5
+157,Colina,15,Ciudad Lineal,55.97,True,444014.4,4478807.3
+158,Atalaya,15,Ciudad Lineal,24.89,True,443626.8,4479501.2
+159,Costillares,15,Ciudad Lineal,142.72,True,443334.1,4480877.8
+161,Palomas,16,Hortaleza,106.88,True,447754.9,4478175.9
+162,Piovera,16,Hortaleza,313.97,True,446151.5,4478532.5
+163,Canillas,16,Hortaleza,252.25,True,445426.2,4479433.4
+164,Pinar del Rey,16,Hortaleza,266.48,True,445152.0,4480401.9
+165,Apóstol Santiago,16,Hortaleza,120.51,True,444105.3,4480844.4
+166,Valdefuentes,16,Hortaleza,1702.32,True,446176.0,4482753.1
+171,Villaverde Alto - Casco Histórico de Villaverde,17,Villaverde,925.4,True,439786.8,4465896.6
+172,San Cristóbal,17,Villaverde,108.25,True,441533.8,4465820.9
+173,Butarque,17,Villaverde,638.18,True,442559.1,4465392.6
+174,Los Rosales,17,Villaverde,154.07,True,441536.6,4467464.8
+175,Ángeles,17,Villaverde,193.53,True,440632.5,4467482.2
+181,Casco Histórico de Vallecas,18,Villa de Vallecas,4298.92,True,447491.3,4466331.9
+182,Santa Eugenia,18,Villa de Vallecas,208.02,True,448110.1,4470494.4
+183,Ensanche de Vallecas,18,Villa de Vallecas,634.11,True,448851.2,4468601.2
+191,Casco Histórico de Vicálvaro,19,Vicálvaro,2107.6,True,450778.6,4471113.1
+192,Valdebernardo,19,Vicálvaro,255.51,True,447585.6,4471960.9
+193,Valderrivas,19,Vicálvaro,64.31,True,448859.3,4472194.6
+194,El Cañaveral,19,Vicálvaro,1056.77,True,453686.5,4472701.9
+201,Simancas,20,San Blas - Canillejas,227.63,True,446981.7,4476263.7
+202,Hellín,20,San Blas - Canillejas,55.06,True,447680.5,4475772.5
+203,Amposta,20,San Blas - Canillejas,37.03,True,447234.3,4475241.3
+204,Arcos,20,San Blas - Canillejas,130.52,True,447607.5,4474693.6
+205,Rosas,20,San Blas - Canillejas,929.37,True,449589.6,4475395.2
+206,Rejas,20,San Blas - Canillejas,501.6,True,451648.1,4477317.0
+207,Canillejas,20,San Blas - Canillejas,159.77,True,448224.1,4477135.7
+208,El Salvador,20,San Blas - Canillejas,188.01,True,446491.6,4477373.2
+211,Alameda de Osuna,21,Barajas,203.13,True,449818.2,4478581.4
+212,Aeropuerto,21,Barajas,2966.47,True,452237.8,4481029.1
+213,Casco Histórico de Barajas,21,Barajas,54.94,True,450931.4,4480530.2
+214,Timón,21,Barajas,479.84,True,448842.3,4480810.6
+215,Corralejos,21,Barajas,467.25,True,448527.3,4479457.3
