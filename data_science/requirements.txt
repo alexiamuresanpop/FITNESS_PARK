@@ -1,0 +1,15 @@
+# Python 3.14 -- versions used to produce model_outputs/
+numpy==2.5.4
+pandas==3.0.6
+openpyxl
+statsmodels==0.15.0
+scikit-learn==1.9.1
+scipy
+matplotlib==3.11.2
+geopandas==1.2.0
+shapely==2.2.0
+pyproj==3.8.0
+pyogrio
+nbformat
+nbconvert
+ipykernel

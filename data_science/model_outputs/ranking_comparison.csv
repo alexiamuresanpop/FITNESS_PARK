@@ -1,0 +1,6 @@
+ranking,top-5,median ΔBN of its top-5 (€/yr),mean P(ΔBN>0) top-5,top-10 overlap with KPI
+KPI ΔBN (profit),"San Cristóbal, Los Rosales, Ángeles, San Fermín, Orcasur",535138.3247415286,0.9984,10.0
+Classifier (past decisions),"Embajadores, Universidad, Goya, Trafalgar, Guindalera",-254037.34642092322,0.1667,1.0
+Original count model,"Valverde, Guindalera, Hispanoamérica, Aravaca, Ríos Rosas",-431708.6638408281,0.1366,0.0
+Consensus (classifier + clusters),"Goya, Guindalera, Puerta del Ángel, Lista, Justicia",-112072.53816592772,0.2577,
+Current rule (Aluche),Aluche,236017.50186946738,0.853,
